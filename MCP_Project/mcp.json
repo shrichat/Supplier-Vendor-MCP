@@ -1,0 +1,26 @@
+{
+  "name": "supplier-scorecard-mcp",
+  "version": "0.1.0",
+  "description": "Compute supplier KPIs and suggest actions from CSV data",
+  "tools": [
+    {
+      "name": "get_kpis",
+      "description": "Return KPI metrics (OTD, cycle time, defect %, SLA adherence) for a supplier and optional YYYY-MM period.",
+      "input_schema": {
+        "type": "object",
+        "properties": { "supplier": {"type":"string"}, "period": {"type":"string"} },
+        "required": ["supplier"]
+      }
+    },
+    {
+      "name": "get_actions",
+      "description": "Return action recommendations for a supplier based on KPIs.",
+      "input_schema": {
+        "type": "object",
+        "properties": { "supplier": {"type":"string"} },
+        "required": ["supplier"]
+      }
+    }
+  ],
+  "servers": [{ "url": "http://localhost:8000" }]
+}

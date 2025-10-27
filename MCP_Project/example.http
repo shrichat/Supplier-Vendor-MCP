@@ -1,0 +1,16 @@
+### Get KPIs (optionally filter by period = YYYY-MM)
+POST http://localhost:8000/get_kpis
+Content-Type: application/json
+
+{
+  "supplier": "ACME",
+  "period": "2024-11"
+}
+
+### Get Actions
+POST http://localhost:8000/get_actions
+Content-Type: application/json
+
+{
+  "supplier": "ACME"
+}
